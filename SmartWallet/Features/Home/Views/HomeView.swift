@@ -9,9 +9,11 @@ import SwiftUI
 
 struct HomeView: View {
     var body: some View {
-        VStack{
-            HomeHeaderView()
-            Spacer().frame(height: 600)
+        VStack {
+            AppHeaderView()
+            HomeStoresView()
+            ProductsListView(products: productsList)
+
         }
     }
 }

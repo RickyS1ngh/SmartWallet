@@ -7,11 +7,11 @@
 
 import SwiftUI
 
-struct HomeHeaderView: View {
+struct AppHeaderView: View {
     @State private var searchItem: String = ""
     var body: some View {
-        VStack {
 
+        VStack {
             Text(" SmartWallet")
                 .font(.custom("Lighton", size: 25))
                 .foregroundStyle(Color.white)
@@ -31,19 +31,19 @@ struct HomeHeaderView: View {
             .background(Color.white)
             .clipShape(Capsule())
 
-        }.frame(maxWidth: .infinity, maxHeight: 200)
-
-            .background(
-                LinearGradient(
-                    colors: [Color.blue, Color.indigo],
-                    startPoint: .topLeading,
-                    endPoint: .bottomTrailing
-                )
+        }
+        .frame(maxWidth: .infinity, maxHeight: 150)
+        .background(
+            LinearGradient(
+                colors: [Color.blue, Color.indigo],
+                startPoint: .topLeading,
+                endPoint: .bottomTrailing
             )
+        )
 
     }
 }
 
 #Preview {
-    HomeHeaderView()
+    AppHeaderView()
 }

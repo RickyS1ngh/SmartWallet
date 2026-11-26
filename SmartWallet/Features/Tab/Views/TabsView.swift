@@ -13,13 +13,19 @@ struct TabsView: View {
     var body: some View {
         TabView(selection: $selectedTab) {
             Tab("Home", systemImage: "house", value: .home) {
-                HomeView()
+                NavigationStack{
+                    HomeView()
+                }
             }
             Tab("Scan", systemImage: "barcode.viewfinder", value: .scan) {
-                Text("Scan")
+                NavigationStack{
+                    Text("Scan")
+                }
             }
             Tab("Stores", systemImage: "storefront", value: .stores) {
-                Text("Stores")
+                NavigationStack{
+                    Text("Stores")
+                }
             }
 
         }
